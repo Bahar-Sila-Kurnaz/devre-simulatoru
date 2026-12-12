@@ -1,0 +1,4 @@
+* RC alçak geçiren filtre, fc = 1/(2*pi*R*C), yaklaşık 1.59 kHz
+V1 giris 0 1
+R1 giris cikis 1k
+C1 cikis 0 100n

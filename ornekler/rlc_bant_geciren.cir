@@ -1,0 +1,5 @@
+* Seri RLC bant geçiren filtre, f0 yaklaşık 5.03 kHz
+V1 giris 0 1
+L1 giris a 10m
+C1 a cikis 100n
+R1 cikis 0 100
